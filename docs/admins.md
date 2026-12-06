@@ -77,7 +77,8 @@ import { PhotoNamePlayer } from "@site/src/components/PhotoNamePlayer"
       <td>Комьюнити-менеджер</td>
       <td>
         <PhotoNamePlayer nickname="Flammablelion"/><br />
-        <PhotoNamePlayer nickname="mamochkaa"/></td>
+        <PhotoNamePlayer nickname="mamochkaa"/>
+        <PhotoNamePlayer nickname="CelestialSorcery"/></td>
       <td>Сбор обратной связи от игроков, организация мероприятий, работа с рекламой</td>
     </tr>
     <tr>
@@ -87,6 +88,7 @@ import { PhotoNamePlayer } from "@site/src/components/PhotoNamePlayer"
         <PhotoNamePlayer nickname="Flammablelion"/><br />
         <PhotoNamePlayer nickname="mamochkaa"/>
         <PhotoNamePlayer nickname="mulciber_" /><br />
+        <PhotoNamePlayer nickname="CelestialSorcery"/><br />
       </td>
       <td>Рассмотрение заявок по добавлению игроков в вайтлист серверов</td>
     </tr>
@@ -95,6 +97,7 @@ import { PhotoNamePlayer } from "@site/src/components/PhotoNamePlayer"
       <td>
         <PhotoNamePlayer nickname="yantar1k"/><br />
         <PhotoNamePlayer nickname="Flammablelion"/><br />
+        <PhotoNamePlayer nickname="CelestialSorcery"/><br />
         <PhotoNamePlayer nickname="Kemerfund"/>
       </td>
       <td>Модерация внутриигрового текствого и голосового чатов, прочих аспектов игры</td>
@@ -108,6 +111,7 @@ import { PhotoNamePlayer } from "@site/src/components/PhotoNamePlayer"
       <td>Администратор Telegram-канала объявлений</td>
       <td>
         <PhotoNamePlayer nickname="Flammablelion"/><br />
+        <PhotoNamePlayer nickname="CelestialSorcery"/><br />
         <PhotoNamePlayer nickname="mamochkaa"/>
       </td>
       <td>Редакция и размещение сообщений игроков в канале объявлений HardShard</td>
